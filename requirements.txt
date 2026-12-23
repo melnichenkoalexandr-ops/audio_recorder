@@ -1,0 +1,4 @@
+pyaudiowpatch>=0.2.12.9
+lameenc>=1.9.0
+numpy>=2.0
+pyinstaller>=6.0
